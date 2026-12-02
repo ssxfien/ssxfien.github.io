@@ -16,20 +16,3 @@ Size: 4494
 MD5sum: 61c606586a407d92d328fdca914676c5
 SHA1: a0c862e7c99d82e1d8d9083ca1fc2fb803f925c0
 SHA256: 67c03afc0a875f2eb3685e70b7fe54cb6dabdbd2813201693ddfef7ab88bcc67
-
-Package: com.ssxfien.limelightreborn
-Name: imelight Reborn
-Version: 8.1
-Architecture: iphoneos-arm64
-Section: Themes
-Author: ssxfien
-Maintainer: ssxfien
-Installed-Size: 16793
-Description: A custom neon outline theme pack.
-Depiction: https://ssxfien.github.io/depictions/com.ssxfien.limelightreborn.html
-SileoDepiction: https://ssxfien.github.io/depictions/com.ssxfien.limelightreborn.json
-Filename: debs/com.ssxfien.limelightreborn_8.1_iphoneos-arm64.deb
-Size: 15844060
-MD5sum: ac6a36d716de2d07974377fcc341092d
-SHA1: 9e7f871ac2ee7ded8afa505e47edb6251bd1ed7e
-SHA256: ff349b7ddc47a69e8610ad33ff3d947b96395c4cd689b88cccb499e3289ad5c8
